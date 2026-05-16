@@ -1,0 +1,30 @@
+/* PROJECT NAME: CSA36FX30_PD_Demo				         */
+/* CAMPANY     : Chipsea technologies Co., LTD.    */
+/* LANGUAGE    : C                                 */
+/* EDITOR      : Lai-yi-jia                        */
+/* DATE        : 2018.03.01                        */
+/*-------------------------------------------------*/
+//
+//-------------------------------------------------
+//Include Header
+#include "global_define.h"
+
+//Main function
+int main(void)
+{
+    F_MCU_Initialization();										//MCU初始化
+    F_Initial_Ram();											//系统初始化
+    while(1)
+    {
+        F_TypeC_Detect();
+		//1ms执行的任务
+        if(B_Time_1ms)
+        {
+		//F_PD_Send();
+        }
+
+    }
+
+}
+
+

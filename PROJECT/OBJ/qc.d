@@ -1,0 +1,15 @@
+.\obj\qc.o: ..\SOURCE_FILE\qc.c
+.\obj\qc.o: ..\FWLIB\inc\csa36fx30_acmp.h
+.\obj\qc.o: ..\USER\csa36fx30.h
+.\obj\qc.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\qc.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\qc.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\obj\qc.o: D:\keil\ARM\ARMCC\Bin\..\include\math.h
+.\obj\qc.o: ..\CORE\absacc.h
+.\obj\qc.o: ..\FWLIB\inc\csa36fx30_gpio.h
+.\obj\qc.o: ..\FWLIB\inc\csa36fx30_pwr.h
+.\obj\qc.o: ..\FWLIB\inc\csa36fx30_syscfg.h
+.\obj\qc.o: ..\FWLIB\inc\csa36fx30_tim.h
+.\obj\qc.o: ..\FWLIB\inc\csa36fx30_rcc.h
+.\obj\qc.o: ..\FWLIB\inc\csa36fx30_nvic.h
+.\obj\qc.o: ..\HEAD\qc.h

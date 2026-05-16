@@ -1,0 +1,9 @@
+.\obj\csa36fx30_iwdg.o: ..\FWLIB\src\csa36fx30_iwdg.c
+.\obj\csa36fx30_iwdg.o: ..\FWLIB\inc\csa36fx30_iwdg.h
+.\obj\csa36fx30_iwdg.o: ..\USER\csa36fx30.h
+.\obj\csa36fx30_iwdg.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\csa36fx30_iwdg.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\csa36fx30_iwdg.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\obj\csa36fx30_iwdg.o: D:\keil\ARM\ARMCC\Bin\..\include\math.h
+.\obj\csa36fx30_iwdg.o: ..\CORE\absacc.h
+.\obj\csa36fx30_iwdg.o: ..\FWLIB\inc\csa36fx30_rcc.h

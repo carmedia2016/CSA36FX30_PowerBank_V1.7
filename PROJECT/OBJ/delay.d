@@ -1,0 +1,9 @@
+.\obj\delay.o: ..\SYSTEM\delay\delay.c
+.\obj\delay.o: ..\SYSTEM\delay\delay.h
+.\obj\delay.o: ..\SYSTEM\sys\sys.h
+.\obj\delay.o: ..\USER\csa36fx30.h
+.\obj\delay.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\delay.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\delay.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\obj\delay.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+.\obj\delay.o: ..\CORE\absacc.h

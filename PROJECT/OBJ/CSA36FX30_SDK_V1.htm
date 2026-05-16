@@ -1,0 +1,2798 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html><head>
+<title>Static Call Graph - [.\OBJ\CSA36FX30_SDK_V1.axf]</title></head>
+<body><HR>
+<H1>Static Call Graph for image .\OBJ\CSA36FX30_SDK_V1.axf</H1><HR>
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060750: Last Updated: Tue Jul 05 14:53:54 2022
+<BR><P>
+<H3>Maximum Stack Usage =        232 bytes + Unknown(Cycles, Untraceable Function Pointers)</H3><H3>
+Call chain for Maximum Stack Depth:</H3>
+UPD1_IRQHandler &rArr; F_PD_Receive_Deal &rArr; F_PD_Read &rArr; vendor_define_callback &rArr; PD_ProtSendDataMsg
+<P>
+<H3>
+Mutually Recursive functions
+</H3> <LI><a href="#[1a]">Default_IRQHandler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[1a]">Default_IRQHandler</a><BR>
+ <LI><a href="#[2]">HardFault_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[2]">HardFault_Handler</a><BR>
+ <LI><a href="#[4]">PendSV_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[4]">PendSV_Handler</a><BR>
+ <LI><a href="#[3]">SVC_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[3]">SVC_Handler</a><BR>
+</UL>
+<P>
+<H3>
+Function Pointers
+</H3><UL>
+ <LI><a href="#[16]">ACMP0_IRQHandler</a> from csa36fx30_it.o(i.ACMP0_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[17]">ACMP1_IRQHandler</a> from csa36fx30_it.o(i.ACMP1_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[14]">ADC_IRQHandler</a> from csa36fx30_it.o(i.ADC_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[6]">BOD_IRQHandler</a> from csa36fx30_it.o(i.BOD_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[15]">DAC_IRQHandler</a> from csa36fx30_it.o(i.DAC_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[1a]">Default_IRQHandler</a> from startup_csa36fx30.o(.text) referenced 12 times from startup_csa36fx30.o(RESET)
+ <LI><a href="#[8]">EINT0_IRQHandler</a> from csa36fx30_it.o(i.EINT0_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[9]">EINT1_IRQHandler</a> from csa36fx30_it.o(i.EINT1_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[a]">EINT2_IRQHandler</a> from csa36fx30_it.o(i.EINT2_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[b]">GPAB_IRQHandler</a> from csa36fx30_it.o(i.GPAB_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[2]">HardFault_Handler</a> from csa36fx30_it.o(i.HardFault_Handler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[11]">I2C0_IRQHandler</a> from csa36fx30_it.o(i.I2C0_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[1]">NMI_Handler</a> from csa36fx30_it.o(i.NMI_Handler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[18]">PD_WU_IRQHandler</a> from csa36fx30_it.o(i.PD_WU_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[4]">PendSV_Handler</a> from csa36fx30_it.o(i.PendSV_Handler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[0]">Reset_Handler</a> from startup_csa36fx30.o(.text) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[10]">SPI0_IRQHandler</a> from csa36fx30_it.o(i.SPI0_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[3]">SVC_Handler</a> from csa36fx30_it.o(i.SVC_Handler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[5]">SysTick_Handler</a> from csa36fx30_it.o(i.SysTick_Handler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[1c]">SystemInit</a> from system_csa36fx30.o(i.SystemInit) referenced from startup_csa36fx30.o(.text)
+ <LI><a href="#[c]">TMR0_IRQHandler</a> from csa36fx30_it.o(i.TMR0_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[d]">TMR1_IRQHandler</a> from csa36fx30_it.o(i.TMR1_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[e]">TMR2_IRQHandler</a> from csa36fx30_it.o(i.TMR2_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[19]">TYPEC_IRQHandler</a> from csa36fx30_it.o(i.TYPEC_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[f]">UART0_IRQHandler</a> from csa36fx30_it.o(i.UART0_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[12]">UPD0_IRQHandler</a> from csa36fx30_it.o(i.UPD0_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[13]">UPD1_IRQHandler</a> from csa36fx30_it.o(i.UPD1_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[7]">WDT_IRQHandler</a> from csa36fx30_it.o(i.WDT_IRQHandler) referenced from startup_csa36fx30.o(RESET)
+ <LI><a href="#[1d]">__main</a> from entry.o(.ARM.Collect$$$$00000000) referenced from startup_csa36fx30.o(.text)
+ <LI><a href="#[1b]">main</a> from main.o(i.main) referenced from entry9a.o(.ARM.Collect$$$$0000000B)
+</UL>
+<P>
+<H3>
+Global Symbols
+</H3>
+<P><STRONG><a name="[1d]"></a>__main</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry.o(.ARM.Collect$$$$00000000))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(.text)
+</UL>
+<P><STRONG><a name="[12a]"></a>_main_stk</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry2.o(.ARM.Collect$$$$00000001))
+
+<P><STRONG><a name="[1e]"></a>_main_scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry5.o(.ARM.Collect$$$$00000004))
+<BR><BR>[Calls]<UL><LI><a href="#[1f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+</UL>
+
+<P><STRONG><a name="[25]"></a>__main_after_scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry5.o(.ARM.Collect$$$$00000004))
+<BR><BR>[Called By]<UL><LI><a href="#[1f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+</UL>
+
+<P><STRONG><a name="[12b]"></a>_main_clock</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry7b.o(.ARM.Collect$$$$00000008))
+
+<P><STRONG><a name="[12c]"></a>_main_cpp_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry8b.o(.ARM.Collect$$$$0000000A))
+
+<P><STRONG><a name="[12d]"></a>_main_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry9a.o(.ARM.Collect$$$$0000000B))
+
+<P><STRONG><a name="[12e]"></a>__rt_final_cpp</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry10a.o(.ARM.Collect$$$$0000000D))
+
+<P><STRONG><a name="[12f]"></a>__rt_final_exit</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry11a.o(.ARM.Collect$$$$0000000F))
+
+<P><STRONG><a name="[0]"></a>Reset_Handler</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, startup_csa36fx30.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[1a]"></a>Default_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_csa36fx30.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Default_IRQHandler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Default_IRQHandler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[130]"></a>__aeabi_uidiv</STRONG> (Thumb, 0 bytes, Stack size 12 bytes, uidiv.o(.text), UNUSED)
+
+<P><STRONG><a name="[21]"></a>__aeabi_uidivmod</STRONG> (Thumb, 44 bytes, Stack size 12 bytes, uidiv.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = __aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_PDCur_Deal
+<LI><a href="#[31]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Slide_Average
+<LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_OutVol_Control
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[20]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_idivmod
+</UL>
+
+<P><STRONG><a name="[131]"></a>__aeabi_idiv</STRONG> (Thumb, 0 bytes, Stack size 16 bytes, idiv.o(.text), UNUSED)
+
+<P><STRONG><a name="[20]"></a>__aeabi_idivmod</STRONG> (Thumb, 40 bytes, Stack size 16 bytes, idiv.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = __aeabi_idivmod &rArr; __aeabi_uidivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+</UL>
+
+<P><STRONG><a name="[23]"></a>__aeabi_memset</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[24]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_memset$wrapper
+<LI><a href="#[22]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr
+</UL>
+
+<P><STRONG><a name="[132]"></a>__aeabi_memset4</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text), UNUSED)
+
+<P><STRONG><a name="[133]"></a>__aeabi_memset8</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text), UNUSED)
+
+<P><STRONG><a name="[22]"></a>__aeabi_memclr</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[23]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+</UL>
+
+<P><STRONG><a name="[37]"></a>__aeabi_memclr4</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[fc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_NG
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PreLoadReply
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[100]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Stop
+<LI><a href="#[ff]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Start
+<LI><a href="#[f2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Stop
+<LI><a href="#[f0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Start
+</UL>
+
+<P><STRONG><a name="[134]"></a>__aeabi_memclr8</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, memseta.o(.text), UNUSED)
+
+<P><STRONG><a name="[24]"></a>_memset$wrapper</STRONG> (Thumb, 18 bytes, Stack size 8 bytes, memseta.o(.text), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[23]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memset
+</UL>
+
+<P><STRONG><a name="[1f]"></a>__scatterload</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, init.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[25]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__main_after_scatterload
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_main_scatterload
+</UL>
+
+<P><STRONG><a name="[135]"></a>__scatterload_rt2</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, init.o(.text), UNUSED)
+
+<P><STRONG><a name="[16]"></a>ACMP0_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.ACMP0_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[17]"></a>ACMP1_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.ACMP1_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[f5]"></a>ACMP_Cmd</STRONG> (Thumb, 48 bytes, Stack size 0 bytes, csa36fx30_acmp.o(i.ACMP_Cmd))
+<BR><BR>[Called By]<UL><LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[f7]"></a>ACMP_GetResult</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_acmp.o(i.ACMP_GetResult))
+<BR><BR>[Called By]<UL><LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC30OutVol_Jud
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[f4]"></a>ACMP_Init</STRONG> (Thumb, 94 bytes, Stack size 20 bytes, csa36fx30_acmp.o(i.ACMP_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = ACMP_Init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_30Mode
+<LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC30OutVol_Jud
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[30]"></a>ADC_CHSRStatusConfig</STRONG> (Thumb, 18 bytes, Stack size 8 bytes, csa36fx30_adc.o(i.ADC_CHSRStatusConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = ADC_CHSRStatusConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+<LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvert
+</UL>
+
+<P><STRONG><a name="[27]"></a>ADC_ChannelConfig</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, csa36fx30_adc.o(i.ADC_ChannelConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[26]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ChannelSwitch
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+</UL>
+
+<P><STRONG><a name="[26]"></a>ADC_ChannelSwitch</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, adconvert.o(i.ADC_ChannelSwitch))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = ADC_ChannelSwitch
+</UL>
+<BR>[Calls]<UL><LI><a href="#[28]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_SoftwareStartConvCmd
+<LI><a href="#[29]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ClearFlag
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ChannelConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvert
+</UL>
+
+<P><STRONG><a name="[29]"></a>ADC_ClearFlag</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, csa36fx30_adc.o(i.ADC_ClearFlag))
+<BR><BR>[Called By]<UL><LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Common
+<LI><a href="#[26]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ChannelSwitch
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+</UL>
+
+<P><STRONG><a name="[36]"></a>ADC_Cmd</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, csa36fx30_adc.o(i.ADC_Cmd))
+<BR><BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+</UL>
+
+<P><STRONG><a name="[2a]"></a>ADC_Common</STRONG> (Thumb, 158 bytes, Stack size 16 bytes, adconvert.o(i.ADC_Common))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = ADC_Common &rArr; ADConvertInit &rArr; GPIO_PupdConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[28]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_SoftwareStartConvCmd
+<LI><a href="#[2c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_GetSoftwareStartConvStatus
+<LI><a href="#[29]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ClearFlag
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvert
+</UL>
+
+<P><STRONG><a name="[2c]"></a>ADC_GetSoftwareStartConvStatus</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, csa36fx30_adc.o(i.ADC_GetSoftwareStartConvStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Common
+</UL>
+
+<P><STRONG><a name="[14]"></a>ADC_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.ADC_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[35]"></a>ADC_Init</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_adc.o(i.ADC_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+</UL>
+
+<P><STRONG><a name="[28]"></a>ADC_SoftwareStartConvCmd</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, csa36fx30_adc.o(i.ADC_SoftwareStartConvCmd))
+<BR><BR>[Called By]<UL><LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Common
+<LI><a href="#[26]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ChannelSwitch
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+</UL>
+
+<P><STRONG><a name="[2f]"></a>ADC_VrefSourceConfig</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, csa36fx30_adc.o(i.ADC_VrefSourceConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvert
+</UL>
+
+<P><STRONG><a name="[2d]"></a>ADConvert</STRONG> (Thumb, 494 bytes, Stack size 24 bytes, adconvert.o(i.ADConvert))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = ADConvert &rArr; ADC_Common &rArr; ADConvertInit &rArr; GPIO_PupdConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_VrefSourceConfig
+<LI><a href="#[30]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_CHSRStatusConfig
+<LI><a href="#[31]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Slide_Average
+<LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Common
+<LI><a href="#[26]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ChannelSwitch
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[2b]"></a>ADConvertInit</STRONG> (Thumb, 328 bytes, Stack size 24 bytes, adconvert.o(i.ADConvertInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = ADConvertInit &rArr; GPIO_PupdConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[34]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PupdConfig
+<LI><a href="#[28]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_SoftwareStartConvCmd
+<LI><a href="#[35]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Init
+<LI><a href="#[36]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Cmd
+<LI><a href="#[29]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ClearFlag
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_ChannelConfig
+<LI><a href="#[30]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_CHSRStatusConfig
+<LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Common
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[6]"></a>BOD_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.BOD_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[117]"></a>BSP_BatLow_Check</STRONG> (Thumb, 96 bytes, Stack size 8 bytes, discharge.o(i.BSP_BatLow_Check))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = BSP_BatLow_Check
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[11a]"></a>BSP_CBat_Deal</STRONG> (Thumb, 86 bytes, Stack size 16 bytes, battery_cap.o(i.BSP_CBat_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = BSP_CBat_Deal
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[119]"></a>BSP_CBat_LED</STRONG> (Thumb, 52 bytes, Stack size 0 bytes, battery.o(i.BSP_CBat_LED))
+<BR><BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[38]"></a>BSP_Charge_Control</STRONG> (Thumb, 126 bytes, Stack size 40 bytes, charge.o(i.BSP_Charge_Control))
+<BR><BR>[Stack]<UL><LI>Max Depth = 68<LI>Call Chain = BSP_Charge_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[3a]"></a>BSP_Charge_Pro</STRONG> (Thumb, 132 bytes, Stack size 24 bytes, charge.o(i.BSP_Charge_Pro))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = BSP_Charge_Pro
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[3c]"></a>BSP_DisCharge_Protect_Deal</STRONG> (Thumb, 114 bytes, Stack size 8 bytes, discharge.o(i.BSP_DisCharge_Protect_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_DisCharge_Protect_Deal &rArr; BSP_I2C_Boost_Close &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Boost_Close
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_Protect_Jud
+</UL>
+
+<P><STRONG><a name="[3f]"></a>BSP_DisCharge_Protect_Jud</STRONG> (Thumb, 200 bytes, Stack size 24 bytes, discharge.o(i.BSP_DisCharge_Protect_Jud))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = BSP_DisCharge_Protect_Jud &rArr; BSP_DisCharge_Protect_Deal &rArr; BSP_I2C_Boost_Close &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_Protect_Deal
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[40]"></a>BSP_DisCharge_SmallCur</STRONG> (Thumb, 196 bytes, Stack size 20 bytes, discharge.o(i.BSP_DisCharge_SmallCur))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = BSP_DisCharge_SmallCur
+</UL>
+<BR>[Calls]<UL><LI><a href="#[41]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_SmallCur_Deal
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[41]"></a>BSP_DisCharge_SmallCur_Deal</STRONG> (Thumb, 42 bytes, Stack size 0 bytes, discharge.o(i.BSP_DisCharge_SmallCur_Deal))
+<BR><BR>[Called By]<UL><LI><a href="#[40]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_SmallCur
+</UL>
+
+<P><STRONG><a name="[3d]"></a>BSP_I2C_Boost_Close</STRONG> (Thumb, 28 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_Boost_Close))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_Boost_Close &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_Protect_Deal
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+</UL>
+
+<P><STRONG><a name="[42]"></a>BSP_I2C_Boost_En</STRONG> (Thumb, 80 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_Boost_En))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_Boost_En &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_PR_Swap_Deal
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control_Deal
+</UL>
+
+<P><STRONG><a name="[43]"></a>BSP_I2C_Buck_Close</STRONG> (Thumb, 28 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_Buck_Close))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_Buck_Close &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+</UL>
+
+<P><STRONG><a name="[44]"></a>BSP_I2C_Buck_En</STRONG> (Thumb, 58 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_Buck_En))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_Buck_En &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MicroB_Scan
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+</UL>
+
+<P><STRONG><a name="[45]"></a>BSP_I2C_Buck_Vinreg</STRONG> (Thumb, 58 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_Buck_Vinreg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_Buck_Vinreg &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusJud
+</UL>
+
+<P><STRONG><a name="[46]"></a>BSP_I2C_ChargeCur_Control</STRONG> (Thumb, 12 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_ChargeCur_Control))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_ChargeCur_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_IPwm_Inc
+</UL>
+
+<P><STRONG><a name="[47]"></a>BSP_I2C_IbatCheck</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, i2c.o(i.BSP_I2C_IbatCheck))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_I2C_IbatCheck &rArr; BSP_I2C_ReadReg &rArr; BSP_I2C_ReadByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[49]"></a>BSP_I2C_IbusCheck</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, i2c.o(i.BSP_I2C_IbusCheck))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_I2C_IbusCheck &rArr; BSP_I2C_ReadReg &rArr; BSP_I2C_ReadByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+</UL>
+
+<P><STRONG><a name="[4a]"></a>BSP_I2C_Init</STRONG> (Thumb, 68 bytes, Stack size 16 bytes, i2c.o(i.BSP_I2C_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_Init &rArr; GPIO_PupdConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[34]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PupdConfig
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[67]"></a>BSP_I2C_InitCur</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, i2c.o(i.BSP_I2C_InitCur))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+</UL>
+
+<P><STRONG><a name="[4b]"></a>BSP_I2C_IntCheck</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, i2c.o(i.BSP_I2C_IntCheck))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_I2C_IntCheck &rArr; BSP_I2C_ReadReg &rArr; BSP_I2C_ReadByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[4c]"></a>BSP_I2C_MICRO_OFF</STRONG> (Thumb, 12 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_MICRO_OFF))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_MICRO_OFF &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MicroB_Scan
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+</UL>
+
+<P><STRONG><a name="[4d]"></a>BSP_I2C_MICRO_ON</STRONG> (Thumb, 12 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_MICRO_ON))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_MICRO_ON &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+</UL>
+
+<P><STRONG><a name="[4e]"></a>BSP_I2C_OutVol_Control</STRONG> (Thumb, 354 bytes, Stack size 40 bytes, i2c.o(i.BSP_I2C_OutVol_Control))
+<BR><BR>[Stack]<UL><LI>Max Depth = 68<LI>Call Chain = BSP_I2C_OutVol_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+<LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_NoDetect_Deal
+<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Hard_Reset_Deal
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+</UL>
+
+<P><STRONG><a name="[4f]"></a>BSP_I2C_QC1IN_Control</STRONG> (Thumb, 12 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_QC1IN_Control))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1Status_Init
+<LI><a href="#[110]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1IN_Scan
+<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1Status_Reset
+</UL>
+
+<P><STRONG><a name="[50]"></a>BSP_I2C_ReadByte</STRONG> (Thumb, 114 bytes, Stack size 24 bytes, i2c.o(i.BSP_I2C_ReadByte))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = BSP_I2C_ReadByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ReadInputDataBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+
+<P><STRONG><a name="[48]"></a>BSP_I2C_ReadReg</STRONG> (Thumb, 44 bytes, Stack size 8 bytes, i2c.o(i.BSP_I2C_ReadReg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_ReadReg &rArr; BSP_I2C_ReadByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[53]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteByte
+<LI><a href="#[54]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Stop
+<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Start
+<LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadByte
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_VbusCheck
+<LI><a href="#[59]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_VbatCheck
+<LI><a href="#[4b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_IntCheck
+<LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_IbusCheck
+<LI><a href="#[47]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_IbatCheck
+</UL>
+
+<P><STRONG><a name="[52]"></a>BSP_I2C_Start</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, i2c.o(i.BSP_I2C_Start))
+<BR><BR>[Called By]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+<LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+
+<P><STRONG><a name="[54]"></a>BSP_I2C_Stop</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, i2c.o(i.BSP_I2C_Stop))
+<BR><BR>[Called By]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+<LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+
+<P><STRONG><a name="[55]"></a>BSP_I2C_USB_AllOFF</STRONG> (Thumb, 12 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_USB_AllOFF))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_USB_AllOFF &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control_Deal
+</UL>
+
+<P><STRONG><a name="[56]"></a>BSP_I2C_USB_AllON</STRONG> (Thumb, 12 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_USB_AllON))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_USB_AllON &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_KeyShort_Deal
+</UL>
+
+<P><STRONG><a name="[57]"></a>BSP_I2C_USB_En</STRONG> (Thumb, 32 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_USB_En))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_USB_En &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Load1_Scan
+<LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[58]"></a>BSP_I2C_USB_ON</STRONG> (Thumb, 28 bytes, Stack size 4 bytes, i2c.o(i.BSP_I2C_USB_ON))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_I2C_USB_ON &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+</UL>
+
+<P><STRONG><a name="[59]"></a>BSP_I2C_VbatCheck</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, i2c.o(i.BSP_I2C_VbatCheck))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_I2C_VbatCheck &rArr; BSP_I2C_ReadReg &rArr; BSP_I2C_ReadByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[5a]"></a>BSP_I2C_VbusCheck</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, i2c.o(i.BSP_I2C_VbusCheck))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_I2C_VbusCheck &rArr; BSP_I2C_ReadReg &rArr; BSP_I2C_ReadByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+</UL>
+
+<P><STRONG><a name="[53]"></a>BSP_I2C_WriteByte</STRONG> (Thumb, 100 bytes, Stack size 16 bytes, i2c.o(i.BSP_I2C_WriteByte))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = BSP_I2C_WriteByte
+</UL>
+<BR>[Called By]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+<LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadReg
+</UL>
+
+<P><STRONG><a name="[39]"></a>BSP_I2C_WriteReg</STRONG> (Thumb, 34 bytes, Stack size 12 bytes, i2c.o(i.BSP_I2C_WriteReg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[53]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteByte
+<LI><a href="#[54]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Stop
+<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Start
+</UL>
+<BR>[Called By]<UL><LI><a href="#[45]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_Vinreg
+<LI><a href="#[3d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Boost_Close
+<LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SC8812A_Init
+<LI><a href="#[58]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_ON
+<LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_En
+<LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_OutVol_Control
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_MICRO_OFF
+<LI><a href="#[44]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_En
+<LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Boost_En
+<LI><a href="#[38]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_Charge_Control
+<LI><a href="#[5f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SC8812A_Sleep
+<LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_AllON
+<LI><a href="#[55]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_AllOFF
+<LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_QC1IN_Control
+<LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_MICRO_ON
+<LI><a href="#[46]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ChargeCur_Control
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_Close
+</UL>
+
+<P><STRONG><a name="[5b]"></a>BSP_IPwm_Inc</STRONG> (Thumb, 50 bytes, Stack size 8 bytes, charge.o(i.BSP_IPwm_Inc))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_IPwm_Inc &rArr; BSP_I2C_ChargeCur_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[46]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ChargeCur_Control
+</UL>
+<BR>[Called By]<UL><LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+</UL>
+
+<P><STRONG><a name="[5c]"></a>BSP_KeyShort_Deal</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, power_bank.o(i.BSP_KeyShort_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_KeyShort_Deal &rArr; BSP_I2C_USB_AllON &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_AllON
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyDeal
+</UL>
+
+<P><STRONG><a name="[114]"></a>BSP_LoadIn_Off_Deal</STRONG> (Thumb, 42 bytes, Stack size 12 bytes, discharge.o(i.BSP_LoadIn_Off_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = BSP_LoadIn_Off_Deal
+</UL>
+<BR>[Called By]<UL><LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+</UL>
+
+<P><STRONG><a name="[5d]"></a>BSP_PDCur_Deal</STRONG> (Thumb, 66 bytes, Stack size 8 bytes, charge.o(i.BSP_PDCur_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = BSP_PDCur_Deal &rArr; __aeabi_uidivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusJud
+</UL>
+
+<P><STRONG><a name="[5e]"></a>BSP_SC8812A_Init</STRONG> (Thumb, 116 bytes, Stack size 4 bytes, i2c.o(i.BSP_SC8812A_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_SC8812A_Init &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[5f]"></a>BSP_SC8812A_Sleep</STRONG> (Thumb, 52 bytes, Stack size 4 bytes, i2c.o(i.BSP_SC8812A_Sleep))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BSP_SC8812A_Sleep &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_WriteReg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+</UL>
+
+<P><STRONG><a name="[60]"></a>BSP_SwitchTOLDROM</STRONG> (Thumb, 30 bytes, Stack size 8 bytes, pd_read.o(i.BSP_SwitchTOLDROM))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = BSP_SwitchTOLDROM &rArr; WDG_ClearWDG
+</UL>
+<BR>[Calls]<UL><LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDG_ClearWDG
+<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FMC_SwitchROM
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Disable_Register_Protect
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[64]"></a>BSP_SysMode_Control</STRONG> (Thumb, 370 bytes, Stack size 24 bytes, sys_control.o(i.BSP_SysMode_Control))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = BSP_SysMode_Control &rArr; QC1Status_Reset &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[58]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_ON
+<LI><a href="#[44]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_En
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1Status_Reset
+<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control_Deal
+<LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_MICRO_ON
+<LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_InitCur
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_PR_Swap_Deal
+</UL>
+
+<P><STRONG><a name="[68]"></a>BSP_SysMode_Control_Deal</STRONG> (Thumb, 48 bytes, Stack size 8 bytes, power_bank.o(i.BSP_SysMode_Control_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = BSP_SysMode_Control_Deal &rArr; BSP_I2C_Boost_En &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Boost_En
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+<LI><a href="#[55]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_AllOFF
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+</UL>
+
+<P><STRONG><a name="[69]"></a>BSP_SysMode_End</STRONG> (Thumb, 262 bytes, Stack size 24 bytes, sys_control.o(i.BSP_SysMode_End))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = BSP_SysMode_End &rArr; QC1Status_Init &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Boost_Close
+<LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1Status_Init
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_MICRO_OFF
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+<LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End_Deal
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_Close
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_PR_Swap_Deal
+</UL>
+
+<P><STRONG><a name="[6b]"></a>BSP_SysMode_End_Deal</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, power_bank.o(i.BSP_SysMode_End_Deal))
+<BR><BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+</UL>
+
+<P><STRONG><a name="[118]"></a>BSP_VBat_Jud</STRONG> (Thumb, 68 bytes, Stack size 8 bytes, battery.o(i.BSP_VBat_Jud))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = BSP_VBat_Jud
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[3e]"></a>BSP_VbusDisc_Deal</STRONG> (Thumb, 54 bytes, Stack size 8 bytes, main.o(i.BSP_VbusDisc_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = BSP_VbusDisc_Deal &rArr; GPIO_PinAFConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_Protect_Deal
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_NoDetect_Deal
+<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Hard_Reset_Deal
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+</UL>
+
+<P><STRONG><a name="[6c]"></a>BSP_VbusDisc_DealEnd</STRONG> (Thumb, 82 bytes, Stack size 16 bytes, main.o(i.BSP_VbusDisc_DealEnd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = BSP_VbusDisc_DealEnd &rArr; GPIO_PinAFConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[6d]"></a>BSP_VbusJud</STRONG> (Thumb, 276 bytes, Stack size 24 bytes, discharge.o(i.BSP_VbusJud))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = BSP_VbusJud &rArr; BSP_I2C_Buck_Vinreg &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_PDCur_Deal
+<LI><a href="#[45]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_Vinreg
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+</UL>
+
+<P><STRONG><a name="[15]"></a>DAC_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.DAC_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[95]"></a>DisISPRegProt</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, csa36fx30_fsmc.o(i.DisISPRegProt))
+<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FMC_SwitchROM
+</UL>
+
+<P><STRONG><a name="[10e]"></a>DisRegProt</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, csa36fx30_pwr.o(i.DisRegProt))
+<BR><BR>[Called By]<UL><LI><a href="#[78]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_EnterDeepsleepTwo
+<LI><a href="#[aa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_WWDTCLKConfig
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_SysTickCLKConfig
+<LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_LSICmd
+<LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HSICmd
+<LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HSELSECmd
+<LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HCLKConfig
+<LI><a href="#[a1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_APBPeriphClockCmd
+<LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDG_ClearWDG
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtBistModecmd
+</UL>
+
+<P><STRONG><a name="[63]"></a>Disable_Register_Protect</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, pd_read.o(i.Disable_Register_Protect))
+<BR><BR>[Called By]<UL><LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SwitchTOLDROM
+</UL>
+
+<P><STRONG><a name="[6e]"></a>DispDriver</STRONG> (Thumb, 266 bytes, Stack size 24 bytes, disp.o(i.DispDriver))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = DispDriver &rArr; GPIO_PupdConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ReadInputDataBit
+<LI><a href="#[34]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PupdConfig
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[6f]"></a>DispUpdate</STRONG> (Thumb, 394 bytes, Stack size 20 bytes, disp.o(i.DispUpdate))
+<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = DispUpdate &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[8]"></a>EINT0_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.EINT0_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[9]"></a>EINT1_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.EINT1_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[a]"></a>EINT2_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.EINT2_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[96]"></a>EnISPRegProt</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, csa36fx30_fsmc.o(i.EnISPRegProt))
+<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FMC_SwitchROM
+</UL>
+
+<P><STRONG><a name="[10f]"></a>EnRegProt</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_pwr.o(i.EnRegProt))
+<BR><BR>[Called By]<UL><LI><a href="#[78]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_EnterDeepsleepTwo
+<LI><a href="#[aa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_WWDTCLKConfig
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_SysTickCLKConfig
+<LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_LSICmd
+<LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HSICmd
+<LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HSELSECmd
+<LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HCLKConfig
+<LI><a href="#[a1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_APBPeriphClockCmd
+<LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDG_ClearWDG
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtBistModecmd
+</UL>
+
+<P><STRONG><a name="[70]"></a>Enter_Sleep</STRONG> (Thumb, 756 bytes, Stack size 16 bytes, sleep.o(i.Enter_Sleep))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = Enter_Sleep &rArr; F_PDInit &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[34]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PupdConfig
+<LI><a href="#[36]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC_Cmd
+<LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SC8812A_Init
+<LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Init
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+<LI><a href="#[73]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UART_Cmd
+<LI><a href="#[78]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_EnterDeepsleepTwo
+<LI><a href="#[71]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_CMPVRCmd
+<LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Sleep
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Sleep_Deal
+<LI><a href="#[74]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_CounterCmd
+<LI><a href="#[72]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_VRINCmd
+<LI><a href="#[5f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SC8812A_Sleep
+</UL>
+<BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[7d]"></a>FCPIN_Send_End</STRONG> (Thumb, 208 bytes, Stack size 24 bytes, qc.o(i.FCPIN_Send_End))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = FCPIN_Send_End &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[80]"></a>FCPIN_Send_FC_Low</STRONG> (Thumb, 124 bytes, Stack size 24 bytes, qc.o(i.FCPIN_Send_FC_Low))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FCPIN_Send_FC_Low
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[83]"></a>FCPIN_Send_Ping</STRONG> (Thumb, 124 bytes, Stack size 24 bytes, qc.o(i.FCPIN_Send_Ping))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FCPIN_Send_Ping
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[84]"></a>FCPIN_Start</STRONG> (Thumb, 266 bytes, Stack size 24 bytes, qc.o(i.FCPIN_Start))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = FCPIN_Start &rArr; PreLoadReply
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PreLoadReply
+</UL>
+<BR>[Called By]<UL><LI><a href="#[ec]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Scan
+</UL>
+
+<P><STRONG><a name="[86]"></a>FCPIN_Vbus_Check</STRONG> (Thumb, 266 bytes, Stack size 24 bytes, qc.o(i.FCPIN_Vbus_Check))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = FCPIN_Vbus_Check &rArr; PreLoadReply
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PreLoadReply
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[87]"></a>FCPIN_Wait_Ping</STRONG> (Thumb, 146 bytes, Stack size 16 bytes, qc.o(i.FCPIN_Wait_Ping))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = FCPIN_Wait_Ping &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[88]"></a>FCPOutVol_Deal</STRONG> (Thumb, 3020 bytes, Stack size 32 bytes, qc.o(i.FCPOutVol_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 60<LI>Call Chain = FCPOutVol_Deal &rArr; __aeabi_idivmod &rArr; __aeabi_uidivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;cal_crc8
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PreLoadReply
+<LI><a href="#[22]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr
+<LI><a href="#[20]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_idivmod
+<LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[8a]"></a>FCPSDA_Start</STRONG> (Thumb, 152 bytes, Stack size 8 bytes, qc.o(i.FCPSDA_Start))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FCPSDA_Start &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[8b]"></a>FCP_Read_Data</STRONG> (Thumb, 1268 bytes, Stack size 32 bytes, qc.o(i.FCP_Read_Data))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = FCP_Read_Data &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPAB_IRQHandler
+</UL>
+
+<P><STRONG><a name="[8c]"></a>FCP_Rec_Data_OvTime_Deal</STRONG> (Thumb, 188 bytes, Stack size 24 bytes, qc.o(i.FCP_Rec_Data_OvTime_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = FCP_Rec_Data_OvTime_Deal &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[8d]"></a>FCP_Send_Data</STRONG> (Thumb, 338 bytes, Stack size 24 bytes, qc.o(i.FCP_Send_Data))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = FCP_Send_Data &rArr; FCP_Send_End &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_End
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[8f]"></a>FCP_Send_Deal</STRONG> (Thumb, 324 bytes, Stack size 24 bytes, qc.o(i.FCP_Send_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 112<LI>Call Chain = FCP_Send_Deal &rArr; TxID_Usb_Det &rArr; TxID_Read_Eprom &rArr; TxID_Write &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Usb_Det
+<LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_TxDeal
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Wait_Ping
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Ping
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_FC_Low
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_End
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Data
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Wait_Ping
+<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_Ping
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_FC_Low
+<LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_End
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TMR0_IRQHandler
+</UL>
+
+<P><STRONG><a name="[8e]"></a>FCP_Send_End</STRONG> (Thumb, 78 bytes, Stack size 8 bytes, qc.o(i.FCP_Send_End))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FCP_Send_End &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Data
+</UL>
+
+<P><STRONG><a name="[91]"></a>FCP_Send_FC_Low</STRONG> (Thumb, 124 bytes, Stack size 24 bytes, qc.o(i.FCP_Send_FC_Low))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FCP_Send_FC_Low
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[90]"></a>FCP_Send_Ping</STRONG> (Thumb, 124 bytes, Stack size 24 bytes, qc.o(i.FCP_Send_Ping))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = FCP_Send_Ping
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[92]"></a>FCP_Wait_Ping</STRONG> (Thumb, 142 bytes, Stack size 16 bytes, qc.o(i.FCP_Wait_Ping))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = FCP_Wait_Ping &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[62]"></a>FMC_SwitchROM</STRONG> (Thumb, 26 bytes, Stack size 4 bytes, csa36fx30_fsmc.o(i.FMC_SwitchROM))
+<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = FMC_SwitchROM
+</UL>
+<BR>[Calls]<UL><LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnISPRegProt
+<LI><a href="#[95]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisISPRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SwitchTOLDROM
+</UL>
+
+<P><STRONG><a name="[97]"></a>F_Auto_Retry</STRONG> (Thumb, 362 bytes, Stack size 24 bytes, pd_it.o(i.F_Auto_Retry))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = F_Auto_Retry &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendDataMsg
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+<LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TxChunkData
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TMOUTIE
+</UL>
+
+<P><STRONG><a name="[9c]"></a>F_Hard_Reset</STRONG> (Thumb, 28 bytes, Stack size 8 bytes, pd_send.o(i.F_Hard_Reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = F_Hard_Reset
+</UL>
+<BR>[Calls]<UL><LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TMOUTIE
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[79]"></a>F_MCU_Initialization</STRONG> (Thumb, 742 bytes, Stack size 16 bytes, initialization.o(i.F_MCU_Initialization))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = F_MCU_Initialization &rArr; RCC_HSELSECmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[34]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PupdConfig
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+<LI><a href="#[ac]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WWDG_Init
+<LI><a href="#[ad]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_SetReload
+<LI><a href="#[ae]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_ITConfig
+<LI><a href="#[74]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_CounterCmd
+<LI><a href="#[aa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_WWDTCLKConfig
+<LI><a href="#[a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_UARTCLKConfig
+<LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_TMR2CLKConfig
+<LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_TMR1CLKConfig
+<LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_TMR0CLKConfig
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_SysTickCLKConfig
+<LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_LSICmd
+<LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_I2CCLKConfig
+<LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HSICmd
+<LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HSELSECmd
+<LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_HCLKConfig
+<LI><a href="#[ab]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_FRQDIVCLKConfig
+<LI><a href="#[a1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_APBPeriphClockCmd
+<LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_AHBPeriphClockCmd
+<LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_ADCCLKConfig
+<LI><a href="#[72]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_VRINCmd
+<LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NVIC_IRQxEnable
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[7c]"></a>F_PDInit</STRONG> (Thumb, 224 bytes, Stack size 40 bytes, pd_send.o(i.F_PDInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = F_PDInit &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDInit
+<LI><a href="#[b5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_Init
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+<LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_AHBPeriphClockCmd
+<LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NVIC_IRQxEnable
+<LI><a href="#[b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_UPD01CLKConfig
+<LI><a href="#[b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_PLLEnable
+<LI><a href="#[b1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_PLLConfig
+<LI><a href="#[b3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_GetFlagStatus
+<LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+<LI><a href="#[b6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDStructInit
+<LI><a href="#[b8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXEXHDStructInit
+<LI><a href="#[b9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXEXHDInit
+<LI><a href="#[b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_StructInit
+<LI><a href="#[bc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ITConfig
+<LI><a href="#[bb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlStructInit
+<LI><a href="#[ba]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ClkDivConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[be]"></a>F_PD_IT_SysTick</STRONG> (Thumb, 574 bytes, Stack size 64 bytes, pd_it.o(i.F_PD_IT_SysTick))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = F_PD_IT_SysTick &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDInit
+<LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Send_Emaker_Source_Cap
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendDataMsg
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+<LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Hard_Reset
+<LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_specRevConfig
+<LI><a href="#[c1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_powerRoleConfig
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_Handler
+</UL>
+
+<P><STRONG><a name="[c2]"></a>F_PD_IT_TMOUTIE</STRONG> (Thumb, 276 bytes, Stack size 24 bytes, pd_it.o(i.F_PD_IT_TMOUTIE))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = F_PD_IT_TMOUTIE &rArr; F_Auto_Retry &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDInit
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Hard_Reset
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Auto_Retry
+<LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_specRevConfig
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[c3]"></a>F_PD_IT_TXIE</STRONG> (Thumb, 636 bytes, Stack size 40 bytes, pd_it.o(i.F_PD_IT_TXIE))
+<BR><BR>[Stack]<UL><LI>Max Depth = 208<LI>Call Chain = F_PD_IT_TXIE &rArr; F_PD_Read &rArr; vendor_define_callback &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_dataRoleConfig
+<LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Send_Emaker_Source_Cap
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[c4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_GetFlagStatus
+<LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Hard_Reset
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Auto_Retry
+<LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_specRevConfig
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+<LI><a href="#[c5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtReceiveTxMsgId
+</UL>
+<BR>[Called By]<UL><LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[c6]"></a>F_PD_Read</STRONG> (Thumb, 2610 bytes, Stack size 88 bytes, pd_read.o(i.F_PD_Read))
+<BR><BR>[Stack]<UL><LI>Max Depth = 168<LI>Call Chain = F_PD_Read &rArr; vendor_define_callback &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_dataRoleConfig
+<LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDInit
+<LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Send_Emaker_Source_Cap
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendDataMsg
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+<LI><a href="#[d1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendor_define_callback
+<LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_VconConfig
+<LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_PD51K
+<LI><a href="#[cc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_CCCurrent
+<LI><a href="#[cf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Get_TypeC_VCONConfig
+<LI><a href="#[ca]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Send_All_Source_Cap
+<LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SwitchTOLDROM
+<LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Hard_Reset
+<LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_specRevConfig
+<LI><a href="#[c1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_powerRoleConfig
+<LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TxChunkData
+<LI><a href="#[b8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXEXHDStructInit
+<LI><a href="#[b9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXEXHDInit
+<LI><a href="#[c9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_RECSOPConfig
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+<LI><a href="#[c8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtReceiveRxHead
+<LI><a href="#[cb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtEXTDcmd
+<LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtBistModecmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+</UL>
+
+<P><STRONG><a name="[d2]"></a>F_PD_Receive_Deal</STRONG> (Thumb, 352 bytes, Stack size 40 bytes, pd_read.o(i.F_PD_Receive_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 208<LI>Call Chain = F_PD_Receive_Deal &rArr; F_PD_Read &rArr; vendor_define_callback &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_GetFlagStatus
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+<LI><a href="#[d4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SetPDVersion
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ReceivePdData
+<LI><a href="#[c9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_RECSOPConfig
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+<LI><a href="#[c8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtReceiveRxHead
+<LI><a href="#[22]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr
+</UL>
+<BR>[Called By]<UL><LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[d5]"></a>F_PD_Send</STRONG> (Thumb, 488 bytes, Stack size 48 bytes, pd_send.o(i.F_PD_Send))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = F_PD_Send &rArr; vdm_send_polling &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDInit
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendDataMsg
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+<LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_PD51K
+<LI><a href="#[cc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_CCCurrent
+<LI><a href="#[d6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vdm_send_polling
+<LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_specRevConfig
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendCtrlMsg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[ca]"></a>F_Send_All_Source_Cap</STRONG> (Thumb, 34 bytes, Stack size 0 bytes, pd_send.o(i.F_Send_All_Source_Cap))
+<BR><BR>[Called By]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[c0]"></a>F_Send_Emaker_Source_Cap</STRONG> (Thumb, 160 bytes, Stack size 20 bytes, pd_send.o(i.F_Send_Emaker_Source_Cap))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = F_Send_Emaker_Source_Cap
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[d7]"></a>F_Strategy_Reset</STRONG> (Thumb, 14 bytes, Stack size 8 bytes, pd_send.o(i.F_Strategy_Reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = F_Strategy_Reset &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_NoDetect_Deal
+</UL>
+
+<P><STRONG><a name="[bd]"></a>F_Strategy_Reset2</STRONG> (Thumb, 134 bytes, Stack size 24 bytes, pd_send.o(i.F_Strategy_Reset2))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+<LI><a href="#[bf]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_specRevConfig
+<LI><a href="#[d8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_RST
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[7b]"></a>F_TypeCInit</STRONG> (Thumb, 184 bytes, Stack size 16 bytes, type_c.o(i.F_TypeCInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = F_TypeCInit &rArr; TypeC_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[a1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_APBPeriphClockCmd
+<LI><a href="#[72]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_VRINCmd
+<LI><a href="#[da]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_StructInit
+<LI><a href="#[db]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_Init
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_ITConfig
+<LI><a href="#[dc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_DRPCmd
+<LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_Cmd
+<LI><a href="#[d9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_TypeCCLKConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[df]"></a>F_TypeC_Attached_SNK_Deal</STRONG> (Thumb, 166 bytes, Stack size 24 bytes, main.o(i.F_TypeC_Attached_SNK_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = F_TypeC_Attached_SNK_Deal &rArr; QC1Status_Init &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1Status_Init
+<LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDInit
+<LI><a href="#[b5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_Init
+<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_Cmd
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_MICRO_OFF
+<LI><a href="#[44]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_En
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+</UL>
+<BR>[Called By]<UL><LI><a href="#[128]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;typec_send_pr_swap
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_PR_Swap_Deal
+</UL>
+
+<P><STRONG><a name="[e1]"></a>F_TypeC_Attached_SRC_Deal</STRONG> (Thumb, 344 bytes, Stack size 32 bytes, main.o(i.F_TypeC_Attached_SRC_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 100<LI>Call Chain = F_TypeC_Attached_SRC_Deal &rArr; BSP_I2C_OutVol_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_TXHDInit
+<LI><a href="#[b5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_Init
+<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_Cmd
+<LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Send_Emaker_Source_Cap
+<LI><a href="#[5a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_VbusCheck
+<LI><a href="#[58]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_ON
+<LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_OutVol_Control
+<LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Boost_En
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[e2]"></a>F_TypeC_Detect</STRONG> (Thumb, 1178 bytes, Stack size 24 bytes, type_c.o(i.F_TypeC_Detect))
+<BR><BR>[Stack]<UL><LI>Max Depth = 44<LI>Call Chain = F_TypeC_Detect &rArr; TypeC_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_GetITStatus
+<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_ClearITFlag
+<LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_VconConfig
+<LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_PD51K
+<LI><a href="#[cc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_CCCurrent
+<LI><a href="#[db]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_Init
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_GetAutoDetResult
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[e6]"></a>F_TypeC_Hard_Reset_Deal</STRONG> (Thumb, 90 bytes, Stack size 24 bytes, main.o(i.F_TypeC_Hard_Reset_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 92<LI>Call Chain = F_TypeC_Hard_Reset_Deal &rArr; BSP_I2C_OutVol_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_OutVol_Control
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[e7]"></a>F_TypeC_NoDetect_Deal</STRONG> (Thumb, 208 bytes, Stack size 32 bytes, main.o(i.F_TypeC_NoDetect_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 100<LI>Call Chain = F_TypeC_NoDetect_Deal &rArr; BSP_I2C_OutVol_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_Cmd
+<LI><a href="#[d7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset
+<LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_OutVol_Control
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[e8]"></a>F_TypeC_PR_Swap_Deal</STRONG> (Thumb, 142 bytes, Stack size 16 bytes, main.o(i.F_TypeC_PR_Swap_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = F_TypeC_PR_Swap_Deal &rArr; BSP_SysMode_End &rArr; QC1Status_Init &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+<LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Boost_En
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[77]"></a>F_TypeC_Sleep_Deal</STRONG> (Thumb, 94 bytes, Stack size 8 bytes, type_c.o(i.F_TypeC_Sleep_Deal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = F_TypeC_Sleep_Deal &rArr; TypeC_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_ClearITFlag
+<LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NVIC_IRQxEnable
+<LI><a href="#[db]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_Init
+<LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_ITConfig
+<LI><a href="#[dc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_DRPCmd
+<LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_Cmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+</UL>
+
+<P><STRONG><a name="[e9]"></a>F_TypeC_Time</STRONG> (Thumb, 222 bytes, Stack size 8 bytes, type_c.o(i.F_TypeC_Time))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = F_TypeC_Time &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[cd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_PD51K
+<LI><a href="#[cc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Typec_CCCurrent
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_Handler
+</UL>
+
+<P><STRONG><a name="[b]"></a>GPAB_IRQHandler</STRONG> (Thumb, 96 bytes, Stack size 16 bytes, csa36fx30_it.o(i.GPAB_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = GPAB_IRQHandler &rArr; FCP_Read_Data &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ea]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_GetEXITFlagStatus
+<LI><a href="#[eb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ClearEXITFlag
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[eb]"></a>GPIO_ClearEXITFlag</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, csa36fx30_gpio.o(i.GPIO_ClearEXITFlag))
+<BR><BR>[Called By]<UL><LI><a href="#[b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPAB_IRQHandler
+</UL>
+
+<P><STRONG><a name="[76]"></a>GPIO_EXITConfig</STRONG> (Thumb, 150 bytes, Stack size 8 bytes, csa36fx30_gpio.o(i.GPIO_EXITConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Wait_Ping
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_End
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Data
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Rec_Data_OvTime_Deal
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPSDA_Start
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Wait_Ping
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Vbus_Check
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Start
+<LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_End
+</UL>
+
+<P><STRONG><a name="[ea]"></a>GPIO_GetEXITFlagStatus</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, csa36fx30_gpio.o(i.GPIO_GetEXITFlagStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPAB_IRQHandler
+</UL>
+
+<P><STRONG><a name="[33]"></a>GPIO_ModeConfig</STRONG> (Thumb, 36 bytes, Stack size 8 bytes, csa36fx30_gpio.o(i.GPIO_ModeConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = GPIO_ModeConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DispDriver
+<LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Init
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+<LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_DealEnd
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[32]"></a>GPIO_PinAFConfig</STRONG> (Thumb, 46 bytes, Stack size 12 bytes, csa36fx30_gpio.o(i.GPIO_PinAFConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = GPIO_PinAFConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+<LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_DealEnd
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Rec_Data_OvTime_Deal
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPSDA_Start
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Vbus_Check
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Start
+</UL>
+
+<P><STRONG><a name="[34]"></a>GPIO_PupdConfig</STRONG> (Thumb, 46 bytes, Stack size 16 bytes, csa36fx30_gpio.o(i.GPIO_PupdConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = GPIO_PupdConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DispDriver
+<LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Init
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+<LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Eprom
+</UL>
+
+<P><STRONG><a name="[51]"></a>GPIO_ReadInputDataBit</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, csa36fx30_gpio.o(i.GPIO_ReadInputDataBit))
+<BR><BR>[Called By]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DispDriver
+<LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_ReadByte
+</UL>
+
+<P><STRONG><a name="[3b]"></a>GPIO_WriteBit</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, csa36fx30_gpio.o(i.GPIO_WriteBit))
+<BR><BR>[Called By]<UL><LI><a href="#[3c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_Protect_Deal
+<LI><a href="#[113]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_Scan
+<LI><a href="#[10c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Load1_Scan
+<LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyDeal
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DispDriver
+<LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusJud
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+<LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Init
+<LI><a href="#[3a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_Charge_Pro
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+<LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+<LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_PR_Swap_Deal
+<LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_NoDetect_Deal
+<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Hard_Reset_Deal
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+<LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_DealEnd
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control_Deal
+</UL>
+
+<P><STRONG><a name="[cf]"></a>Get_TypeC_VCONConfig</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.Get_TypeC_VCONConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[ec]"></a>HVIN_Scan</STRONG> (Thumb, 766 bytes, Stack size 24 bytes, qc.o(i.HVIN_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 72<LI>Call Chain = HVIN_Scan &rArr; FCPIN_Start &rArr; PreLoadReply
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[ef]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Scan_Exit
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Start
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[ef]"></a>HVIN_Scan_Exit</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, qc.o(i.HVIN_Scan_Exit))
+<BR><BR>[Called By]<UL><LI><a href="#[ec]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Scan
+</UL>
+
+<P><STRONG><a name="[f0]"></a>HVIN_Start</STRONG> (Thumb, 156 bytes, Stack size 16 bytes, qc.o(i.HVIN_Start))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = HVIN_Start &rArr; SYS_QCOutCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+</UL>
+
+<P><STRONG><a name="[f2]"></a>HVIN_Stop</STRONG> (Thumb, 136 bytes, Stack size 16 bytes, qc.o(i.HVIN_Stop))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = HVIN_Stop &rArr; SYS_QCOutCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+</UL>
+
+<P><STRONG><a name="[f3]"></a>HVOut_Scan</STRONG> (Thumb, 828 bytes, Stack size 40 bytes, qc.o(i.HVOut_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 92<LI>Call Chain = HVOut_Scan &rArr; QCOut_Scan_30Mode &rArr; ACMP_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_ModeConfig
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[71]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_CMPVRCmd
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_CMP0VREFLevelConfig
+<LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_Init
+<LI><a href="#[f7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_GetResult
+<LI><a href="#[f5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_Cmd
+<LI><a href="#[fc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_NG
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[fd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_9V
+<LI><a href="#[fb]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_5V
+<LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_30Mode
+<LI><a href="#[f9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_12V
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPSDA_Start
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[fe]"></a>HVOut_ScanStart</STRONG> (Thumb, 394 bytes, Stack size 40 bytes, qc.o(i.HVOut_ScanStart))
+<BR><BR>[Stack]<UL><LI>Max Depth = 60<LI>Call Chain = HVOut_ScanStart &rArr; ACMP_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_CMP0VREFLevelConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_Init
+<LI><a href="#[f5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_Cmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[ff]"></a>HVOut_Start</STRONG> (Thumb, 134 bytes, Stack size 16 bytes, qc.o(i.HVOut_Start))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = HVOut_Start &rArr; SYS_QCOutCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+</UL>
+
+<P><STRONG><a name="[100]"></a>HVOut_Stop</STRONG> (Thumb, 128 bytes, Stack size 16 bytes, qc.o(i.HVOut_Stop))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = HVOut_Stop &rArr; SYS_QCOutCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+</UL>
+
+<P><STRONG><a name="[65]"></a>HV_Control</STRONG> (Thumb, 58 bytes, Stack size 8 bytes, qc.o(i.HV_Control))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = HV_Control &rArr; HVOut_Stop &rArr; SYS_QCOutCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[100]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Stop
+<LI><a href="#[ff]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Start
+<LI><a href="#[f2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Stop
+<LI><a href="#[f0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Start
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_NoDetect_Deal
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+<LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[7a]"></a>HV_Init</STRONG> (Thumb, 230 bytes, Stack size 16 bytes, qc.o(i.HV_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = HV_Init &rArr; NVIC_IRQxPriorityConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_TMR2CLKConfig
+<LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_TMR1CLKConfig
+<LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;RCC_TMR0CLKConfig
+<LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NVIC_IRQxEnable
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[102]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetClockDivision
+<LI><a href="#[101]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ClkSourceConfig
+<LI><a href="#[105]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ClearCount
+<LI><a href="#[104]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_CNTRCmd
+<LI><a href="#[103]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NVIC_IRQxPriorityConfig
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[106]"></a>HV_RxScan</STRONG> (Thumb, 1010 bytes, Stack size 32 bytes, qc.o(i.HV_RxScan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 44<LI>Call Chain = HV_RxScan &rArr; GPIO_PinAFConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+<LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[107]"></a>HV_Scan</STRONG> (Thumb, 310 bytes, Stack size 24 bytes, qc.o(i.HV_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 116<LI>Call Chain = HV_Scan &rArr; HVOut_Scan &rArr; QCOut_Scan_30Mode &rArr; ACMP_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC30OutVol_Jud
+<LI><a href="#[10a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC30OutVol_Deal
+<LI><a href="#[108]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_TxScan
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[ec]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Scan
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Rec_Data_OvTime_Deal
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Vbus_Check
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[75]"></a>HV_Sleep</STRONG> (Thumb, 96 bytes, Stack size 8 bytes, qc.o(i.HV_Sleep))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = HV_Sleep &rArr; SYS_QCOutCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[105]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ClearCount
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+</UL>
+
+<P><STRONG><a name="[94]"></a>HV_TxDeal</STRONG> (Thumb, 686 bytes, Stack size 24 bytes, qc.o(i.HV_TxDeal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = HV_TxDeal
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[108]"></a>HV_TxScan</STRONG> (Thumb, 236 bytes, Stack size 24 bytes, qc.o(i.HV_TxScan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = HV_TxScan &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[2]"></a>HardFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.HardFault_Handler))
+<BR><BR>[Calls]<UL><LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HardFault_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HardFault_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[11]"></a>I2C0_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.I2C0_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[10b]"></a>KeyDeal</STRONG> (Thumb, 128 bytes, Stack size 24 bytes, keyscan.o(i.KeyDeal))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = KeyDeal &rArr; BSP_KeyShort_Deal &rArr; BSP_I2C_USB_AllON &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+<LI><a href="#[5c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_KeyShort_Deal
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[127]"></a>KeyScan</STRONG> (Thumb, 94 bytes, Stack size 0 bytes, keyscan.o(i.KeyScan))
+<BR><BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[10c]"></a>Load1_Scan</STRONG> (Thumb, 110 bytes, Stack size 16 bytes, input.o(i.Load1_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = Load1_Scan &rArr; BSP_I2C_USB_En &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_En
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[129]"></a>Load2_Scan</STRONG> (Thumb, 60 bytes, Stack size 12 bytes, input.o(i.Load2_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = Load2_Scan
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[10d]"></a>MicroB_Scan</STRONG> (Thumb, 214 bytes, Stack size 24 bytes, input.o(i.MicroB_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = MicroB_Scan &rArr; QC1Status_Init &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1Status_Init
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_MICRO_OFF
+<LI><a href="#[44]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Buck_En
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[1]"></a>NMI_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.NMI_Handler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[af]"></a>NVIC_IRQxEnable</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, csa36fx30_nvic.o(i.NVIC_IRQxEnable))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Sleep_Deal
+</UL>
+
+<P><STRONG><a name="[103]"></a>NVIC_IRQxPriorityConfig</STRONG> (Thumb, 52 bytes, Stack size 20 bytes, csa36fx30_nvic.o(i.NVIC_IRQxPriorityConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = NVIC_IRQxPriorityConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+</UL>
+
+<P><STRONG><a name="[122]"></a>PD_ClearFlag</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_ClearFlag))
+<BR><BR>[Called By]<UL><LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[ba]"></a>PD_ClkDivConfig</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_ClkDivConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[e0]"></a>PD_Cmd</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_Cmd))
+<BR><BR>[Called By]<UL><LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_NoDetect_Deal
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+</UL>
+
+<P><STRONG><a name="[98]"></a>PD_FIFOCtrlInit</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_FIFOCtrlInit))
+<BR><BR>[Called By]<UL><LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[d1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendor_define_callback
+<LI><a href="#[d6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vdm_send_polling
+<LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Auto_Retry
+</UL>
+
+<P><STRONG><a name="[bb]"></a>PD_FIFOCtrlStructInit</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_FIFOCtrlStructInit))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[c4]"></a>PD_GetFlagStatus</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_GetFlagStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[121]"></a>PD_GetITStatus</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_GetITStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[13]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UPD1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[bc]"></a>PD_ITConfig</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_ITConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[b5]"></a>PD_Init</STRONG> (Thumb, 72 bytes, Stack size 8 bytes, csa36fx30_upd.o(i.PD_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = PD_Init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[128]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;typec_send_pr_swap
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+</UL>
+
+<P><STRONG><a name="[d0]"></a>PD_ProtBistModecmd</STRONG> (Thumb, 18 bytes, Stack size 16 bytes, csa36fx30_upd.o(i.PD_ProtBistModecmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = PD_ProtBistModecmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[cb]"></a>PD_ProtEXTDcmd</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_ProtEXTDcmd))
+<BR><BR>[Called By]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[c8]"></a>PD_ProtReceiveRxHead</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_ProtReceiveRxHead))
+<BR><BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[c5]"></a>PD_ProtReceiveTxMsgId</STRONG> (Thumb, 44 bytes, Stack size 8 bytes, csa36fx30_upd.o(i.PD_ProtReceiveTxMsgId))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = PD_ProtReceiveTxMsgId
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+</UL>
+
+<P><STRONG><a name="[99]"></a>PD_ProtSendCtrlMsg</STRONG> (Thumb, 38 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_ProtSendCtrlMsg))
+<BR><BR>[Called By]<UL><LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TMOUTIE
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Hard_Reset
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Auto_Retry
+</UL>
+
+<P><STRONG><a name="[9a]"></a>PD_ProtSendDataMsg</STRONG> (Thumb, 68 bytes, Stack size 16 bytes, csa36fx30_upd.o(i.PD_ProtSendDataMsg))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = PD_ProtSendDataMsg
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[d1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendor_define_callback
+<LI><a href="#[d6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vdm_send_polling
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Auto_Retry
+</UL>
+
+<P><STRONG><a name="[c9]"></a>PD_RECSOPConfig</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_RECSOPConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[d8]"></a>PD_RST</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_RST))
+<BR><BR>[Called By]<UL><LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+</UL>
+
+<P><STRONG><a name="[d3]"></a>PD_ReceivePdData</STRONG> (Thumb, 40 bytes, Stack size 12 bytes, csa36fx30_upd.o(i.PD_ReceivePdData))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = PD_ReceivePdData
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+</UL>
+
+<P><STRONG><a name="[b4]"></a>PD_StructInit</STRONG> (Thumb, 36 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_StructInit))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[b9]"></a>PD_TXEXHDInit</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_TXEXHDInit))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[b8]"></a>PD_TXEXHDStructInit</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_TXEXHDStructInit))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[b7]"></a>PD_TXHDInit</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, csa36fx30_upd.o(i.PD_TXHDInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = PD_TXHDInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+<LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TMOUTIE
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[b6]"></a>PD_TXHDStructInit</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_TXHDStructInit))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[9b]"></a>PD_TxChunkData</STRONG> (Thumb, 84 bytes, Stack size 16 bytes, csa36fx30_upd.o(i.PD_TxChunkData))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = PD_TxChunkData
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Auto_Retry
+</UL>
+
+<P><STRONG><a name="[18]"></a>PD_WU_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.PD_WU_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[c7]"></a>PD_dataRoleConfig</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_dataRoleConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[128]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;typec_send_pr_swap
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[c1]"></a>PD_powerRoleConfig</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_powerRoleConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[bf]"></a>PD_specRevConfig</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, csa36fx30_upd.o(i.PD_specRevConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TMOUTIE
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+<LI><a href="#[bd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Strategy_Reset2
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[f6]"></a>PWR_CMP0VREFLevelConfig</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, csa36fx30_pwr.o(i.PWR_CMP0VREFLevelConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_30Mode
+<LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC30OutVol_Jud
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[71]"></a>PWR_CMPVRCmd</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, csa36fx30_pwr.o(i.PWR_CMPVRCmd))
+<BR><BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[78]"></a>PWR_EnterDeepsleepTwo</STRONG> (Thumb, 44 bytes, Stack size 4 bytes, csa36fx30_pwr.o(i.PWR_EnterDeepsleepTwo))
+<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = PWR_EnterDeepsleepTwo
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+</UL>
+
+<P><STRONG><a name="[72]"></a>PWR_VRINCmd</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, csa36fx30_pwr.o(i.PWR_VRINCmd))
+<BR><BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+</UL>
+
+<P><STRONG><a name="[4]"></a>PendSV_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.PendSV_Handler))
+<BR><BR>[Calls]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PendSV_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PendSV_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[126]"></a>Polling_ErrorTime</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, adconvert.o(i.Polling_ErrorTime))
+<BR><BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[85]"></a>PreLoadReply</STRONG> (Thumb, 524 bytes, Stack size 24 bytes, qc.o(i.PreLoadReply))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = PreLoadReply
+</UL>
+<BR>[Calls]<UL><LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Vbus_Check
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Start
+</UL>
+
+<P><STRONG><a name="[110]"></a>QC1IN_Scan</STRONG> (Thumb, 378 bytes, Stack size 24 bytes, sc8812a_qc.o(i.QC1IN_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = QC1IN_Scan &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_QC1IN_Control
+<LI><a href="#[111]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1IN_Scan_Exit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[111]"></a>QC1IN_Scan_Exit</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, sc8812a_qc.o(i.QC1IN_Scan_Exit))
+<BR><BR>[Called By]<UL><LI><a href="#[110]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1IN_Scan
+</UL>
+
+<P><STRONG><a name="[6a]"></a>QC1Status_Init</STRONG> (Thumb, 36 bytes, Stack size 8 bytes, sc8812a_qc.o(i.QC1Status_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = QC1Status_Init &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_QC1IN_Control
+</UL>
+<BR>[Called By]<UL><LI><a href="#[10d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MicroB_Scan
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+</UL>
+
+<P><STRONG><a name="[66]"></a>QC1Status_Reset</STRONG> (Thumb, 48 bytes, Stack size 8 bytes, sc8812a_qc.o(i.QC1Status_Reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = QC1Status_Reset &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_QC1IN_Control
+</UL>
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+</UL>
+
+<P><STRONG><a name="[10a]"></a>QC30OutVol_Deal</STRONG> (Thumb, 132 bytes, Stack size 0 bytes, qc.o(i.QC30OutVol_Deal))
+<BR><BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[109]"></a>QC30OutVol_Jud</STRONG> (Thumb, 678 bytes, Stack size 48 bytes, qc.o(i.QC30OutVol_Jud))
+<BR><BR>[Stack]<UL><LI>Max Depth = 68<LI>Call Chain = QC30OutVol_Jud &rArr; ACMP_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_CMP0VREFLevelConfig
+<LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_Init
+<LI><a href="#[f7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_GetResult
+</UL>
+<BR>[Called By]<UL><LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+</UL>
+
+<P><STRONG><a name="[f9]"></a>QCOut_Scan_12V</STRONG> (Thumb, 52 bytes, Stack size 8 bytes, qc.o(i.QCOut_Scan_12V))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = QCOut_Scan_12V
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[fa]"></a>QCOut_Scan_30Mode</STRONG> (Thumb, 126 bytes, Stack size 32 bytes, qc.o(i.QCOut_Scan_30Mode))
+<BR><BR>[Stack]<UL><LI>Max Depth = 52<LI>Call Chain = QCOut_Scan_30Mode &rArr; ACMP_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[f6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWR_CMP0VREFLevelConfig
+<LI><a href="#[f4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ACMP_Init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[fb]"></a>QCOut_Scan_5V</STRONG> (Thumb, 50 bytes, Stack size 8 bytes, qc.o(i.QCOut_Scan_5V))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = QCOut_Scan_5V
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[fd]"></a>QCOut_Scan_9V</STRONG> (Thumb, 52 bytes, Stack size 8 bytes, qc.o(i.QCOut_Scan_9V))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = QCOut_Scan_9V
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[f8]"></a>QCOut_Scan_End</STRONG> (Thumb, 312 bytes, Stack size 24 bytes, qc.o(i.QCOut_Scan_End))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = QCOut_Scan_End &rArr; GPIO_EXITConfig &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PinAFConfig
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[ed]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCOutCmd
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMxFCPCmd
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[fc]"></a>QCOut_Scan_NG</STRONG> (Thumb, 124 bytes, Stack size 16 bytes, qc.o(i.QCOut_Scan_NG))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = QCOut_Scan_NG
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ee]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_QCPullDownConfig
+<LI><a href="#[f1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SYS_DMPxShortCmd
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_memclr4
+</UL>
+<BR>[Called By]<UL><LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+</UL>
+
+<P><STRONG><a name="[a9]"></a>RCC_ADCCLKConfig</STRONG> (Thumb, 36 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_ADCCLKConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_ADCCLKConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[a0]"></a>RCC_AHBPeriphClockCmd</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_AHBPeriphClockCmd))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[a1]"></a>RCC_APBPeriphClockCmd</STRONG> (Thumb, 32 bytes, Stack size 16 bytes, csa36fx30_rcc.o(i.RCC_APBPeriphClockCmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = RCC_APBPeriphClockCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[ab]"></a>RCC_FRQDIVCLKConfig</STRONG> (Thumb, 36 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_FRQDIVCLKConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_FRQDIVCLKConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[b3]"></a>RCC_GetFlagStatus</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_GetFlagStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[a3]"></a>RCC_HCLKConfig</STRONG> (Thumb, 38 bytes, Stack size 24 bytes, csa36fx30_rcc.o(i.RCC_HCLKConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = RCC_HCLKConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[9f]"></a>RCC_HSELSECmd</STRONG> (Thumb, 84 bytes, Stack size 24 bytes, csa36fx30_rcc.o(i.RCC_HSELSECmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = RCC_HSELSECmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[9d]"></a>RCC_HSICmd</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_HSICmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_HSICmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[a7]"></a>RCC_I2CCLKConfig</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_I2CCLKConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[9e]"></a>RCC_LSICmd</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_LSICmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_LSICmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[b1]"></a>RCC_PLLConfig</STRONG> (Thumb, 110 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_PLLConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[b2]"></a>RCC_PLLEnable</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_PLLEnable))
+<BR><BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[a2]"></a>RCC_SysTickCLKConfig</STRONG> (Thumb, 46 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_SysTickCLKConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_SysTickCLKConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[a6]"></a>RCC_TMR0CLKConfig</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_TMR0CLKConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[a5]"></a>RCC_TMR1CLKConfig</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_TMR1CLKConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[a4]"></a>RCC_TMR2CLKConfig</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_TMR2CLKConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[d9]"></a>RCC_TypeCCLKConfig</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_rcc.o(i.RCC_TypeCCLKConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+</UL>
+
+<P><STRONG><a name="[a8]"></a>RCC_UARTCLKConfig</STRONG> (Thumb, 38 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_UARTCLKConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_UARTCLKConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[b0]"></a>RCC_UPD01CLKConfig</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_UPD01CLKConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_UPD01CLKConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+</UL>
+
+<P><STRONG><a name="[aa]"></a>RCC_WWDTCLKConfig</STRONG> (Thumb, 30 bytes, Stack size 8 bytes, csa36fx30_rcc.o(i.RCC_WWDTCLKConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = RCC_WWDTCLKConfig
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[10]"></a>SPI0_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.SPI0_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[3]"></a>SVC_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.SVC_Handler))
+<BR><BR>[Calls]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SVC_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SVC_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[f1]"></a>SYS_DMPxShortCmd</STRONG> (Thumb, 50 bytes, Stack size 0 bytes, csa36fx30_syscfg.o(i.SYS_DMPxShortCmd))
+<BR><BR>[Called By]<UL><LI><a href="#[fc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_NG
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[100]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Stop
+<LI><a href="#[ff]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Start
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[f2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Stop
+<LI><a href="#[f0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Start
+</UL>
+
+<P><STRONG><a name="[7f]"></a>SYS_DMxFCPCmd</STRONG> (Thumb, 62 bytes, Stack size 16 bytes, csa36fx30_syscfg.o(i.SYS_DMxFCPCmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = SYS_DMxFCPCmd
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Wait_Ping
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_End
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Data
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Rec_Data_OvTime_Deal
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPSDA_Start
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Wait_Ping
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Vbus_Check
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Start
+<LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_End
+</UL>
+
+<P><STRONG><a name="[ed]"></a>SYS_QCOutCmd</STRONG> (Thumb, 134 bytes, Stack size 8 bytes, csa36fx30_syscfg.o(i.SYS_QCOutCmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = SYS_QCOutCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Sleep
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[100]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Stop
+<LI><a href="#[ff]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Start
+<LI><a href="#[fe]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_ScanStart
+<LI><a href="#[f2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Stop
+<LI><a href="#[f0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Start
+<LI><a href="#[ec]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Scan
+</UL>
+
+<P><STRONG><a name="[ee]"></a>SYS_QCPullDownConfig</STRONG> (Thumb, 52 bytes, Stack size 0 bytes, csa36fx30_syscfg.o(i.SYS_QCPullDownConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[fc]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_NG
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[100]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Stop
+<LI><a href="#[ff]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Start
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[f2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Stop
+<LI><a href="#[f0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Start
+<LI><a href="#[ec]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVIN_Scan
+</UL>
+
+<P><STRONG><a name="[d4]"></a>SetPDVersion</STRONG> (Thumb, 54 bytes, Stack size 8 bytes, pd_read.o(i.SetPDVersion))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = SetPDVersion
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+</UL>
+
+<P><STRONG><a name="[116]"></a>Sleep_Control</STRONG> (Thumb, 62 bytes, Stack size 0 bytes, sleep.o(i.Sleep_Control))
+<BR><BR>[Called By]<UL><LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+</UL>
+
+<P><STRONG><a name="[31]"></a>Slide_Average</STRONG> (Thumb, 36 bytes, Stack size 8 bytes, adconvert.o(i.Slide_Average))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = Slide_Average &rArr; __aeabi_uidivmod
+</UL>
+<BR>[Calls]<UL><LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_uidivmod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvert
+</UL>
+
+<P><STRONG><a name="[112]"></a>SlotBranch100ms</STRONG> (Thumb, 110 bytes, Stack size 16 bytes, main.o(i.SlotBranch100ms))
+<BR><BR>[Stack]<UL><LI>Max Depth = 120<LI>Call Chain = SlotBranch100ms &rArr; SlotBranch1s &rArr; Enter_Sleep &rArr; F_PDInit &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[113]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_Scan
+<LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusJud
+<LI><a href="#[114]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_LoadIn_Off_Deal
+<LI><a href="#[5b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_IPwm_Inc
+<LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_IbusCheck
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[115]"></a>SlotBranch1s</STRONG> (Thumb, 214 bytes, Stack size 24 bytes, main.o(i.SlotBranch1s))
+<BR><BR>[Stack]<UL><LI>Max Depth = 104<LI>Call Chain = SlotBranch1s &rArr; Enter_Sleep &rArr; F_PDInit &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[116]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Sleep_Control
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+<LI><a href="#[118]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VBat_Jud
+<LI><a href="#[59]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_VbatCheck
+<LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_USB_En
+<LI><a href="#[47]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_IbatCheck
+<LI><a href="#[40]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_SmallCur
+<LI><a href="#[38]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_Charge_Control
+<LI><a href="#[119]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_CBat_LED
+<LI><a href="#[11a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_CBat_Deal
+<LI><a href="#[117]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_BatLow_Check
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+</UL>
+
+<P><STRONG><a name="[74]"></a>SysTick_CounterCmd</STRONG> (Thumb, 38 bytes, Stack size 0 bytes, csa36fx30_systick.o(i.SysTick_CounterCmd))
+<BR><BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+</UL>
+
+<P><STRONG><a name="[5]"></a>SysTick_Handler</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, csa36fx30_it.o(i.SysTick_Handler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 96<LI>Call Chain = SysTick_Handler &rArr; F_PD_IT_SysTick &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[e9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Time
+<LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_SysTick
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[ae]"></a>SysTick_ITConfig</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, csa36fx30_systick.o(i.SysTick_ITConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[ad]"></a>SysTick_SetReload</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, csa36fx30_systick.o(i.SysTick_SetReload))
+<BR><BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[1c]"></a>SystemInit</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, system_csa36fx30.o(i.SystemInit))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(.text)
+</UL>
+<P><STRONG><a name="[104]"></a>TIM_CNTRCmd</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_CNTRCmd))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+</UL>
+
+<P><STRONG><a name="[105]"></a>TIM_ClearCount</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_ClearCount))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Sleep
+</UL>
+
+<P><STRONG><a name="[11b]"></a>TIM_ClearITflag</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_ClearITflag))
+<BR><BR>[Called By]<UL><LI><a href="#[d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TMR1_IRQHandler
+<LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TMR0_IRQHandler
+</UL>
+
+<P><STRONG><a name="[101]"></a>TIM_ClkSourceConfig</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_ClkSourceConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+</UL>
+
+<P><STRONG><a name="[81]"></a>TIM_Cmd</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_Cmd))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+<LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TMR0_IRQHandler
+<LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Sleep
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_30Mode
+<LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC30OutVol_Jud
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Wait_Ping
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Ping
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_FC_Low
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Data
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Wait_Ping
+<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_Ping
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_FC_Low
+</UL>
+
+<P><STRONG><a name="[82]"></a>TIM_ITConfig</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_ITConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+<LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TMR0_IRQHandler
+<LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Sleep
+<LI><a href="#[f8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_End
+<LI><a href="#[fa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QCOut_Scan_30Mode
+<LI><a href="#[109]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC30OutVol_Jud
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[f3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HVOut_Scan
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Wait_Ping
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Ping
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_FC_Low
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Data
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Wait_Ping
+<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_Ping
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_FC_Low
+</UL>
+
+<P><STRONG><a name="[102]"></a>TIM_SetClockDivision</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_SetClockDivision))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+</UL>
+
+<P><STRONG><a name="[7e]"></a>TIM_SetPeriod</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, csa36fx30_tim.o(i.TIM_SetPeriod))
+<BR><BR>[Called By]<UL><LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Read_Data
+<LI><a href="#[11f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Write
+<LI><a href="#[11e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Reset
+<LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Eprom
+<LI><a href="#[11c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read
+<LI><a href="#[108]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_TxScan
+<LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_TxDeal
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Wait_Ping
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Ping
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_FC_Low
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Data
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Rec_Data_OvTime_Deal
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Wait_Ping
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Vbus_Check
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Start
+<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_Ping
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_FC_Low
+<LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPIN_Send_End
+</UL>
+
+<P><STRONG><a name="[c]"></a>TMR0_IRQHandler</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, csa36fx30_it.o(i.TMR0_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 120<LI>Call Chain = TMR0_IRQHandler &rArr; FCP_Send_Deal &rArr; TxID_Usb_Det &rArr; TxID_Read_Eprom &rArr; TxID_Write &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ITConfig
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_Cmd
+<LI><a href="#[11b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ClearITflag
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[d]"></a>TMR1_IRQHandler</STRONG> (Thumb, 10 bytes, Stack size 8 bytes, csa36fx30_it.o(i.TMR1_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = TMR1_IRQHandler
+</UL>
+<BR>[Calls]<UL><LI><a href="#[11b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_ClearITflag
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[e]"></a>TMR2_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.TMR2_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[19]"></a>TYPEC_IRQHandler</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, csa36fx30_it.o(i.TYPEC_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = TYPEC_IRQHandler
+</UL>
+<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_GetITStatus
+<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TypeC_ClearITFlag
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[11c]"></a>TxID_Read</STRONG> (Thumb, 526 bytes, Stack size 24 bytes, qc.o(i.TxID_Read))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = TxID_Read &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[120]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Rom
+<LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Eprom
+</UL>
+
+<P><STRONG><a name="[11d]"></a>TxID_Read_Eprom</STRONG> (Thumb, 422 bytes, Stack size 32 bytes, qc.o(i.TxID_Read_Eprom))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = TxID_Read_Eprom &rArr; TxID_Write &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[34]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_PupdConfig
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+<LI><a href="#[11f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Write
+<LI><a href="#[11e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Reset
+<LI><a href="#[11c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read
+</UL>
+<BR>[Called By]<UL><LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Usb_Det
+</UL>
+
+<P><STRONG><a name="[120]"></a>TxID_Read_Rom</STRONG> (Thumb, 106 bytes, Stack size 24 bytes, qc.o(i.TxID_Read_Rom))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = TxID_Read_Rom &rArr; TxID_Write &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[11f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Write
+<LI><a href="#[11e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Reset
+<LI><a href="#[11c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read
+</UL>
+<BR>[Called By]<UL><LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Usb_Det
+</UL>
+
+<P><STRONG><a name="[11e]"></a>TxID_Reset</STRONG> (Thumb, 184 bytes, Stack size 24 bytes, qc.o(i.TxID_Reset))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = TxID_Reset
+</UL>
+<BR>[Calls]<UL><LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[120]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Rom
+<LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Eprom
+</UL>
+
+<P><STRONG><a name="[93]"></a>TxID_Usb_Det</STRONG> (Thumb, 214 bytes, Stack size 24 bytes, qc.o(i.TxID_Usb_Det))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = TxID_Usb_Det &rArr; TxID_Read_Eprom &rArr; TxID_Write &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[120]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Rom
+<LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Eprom
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCP_Send_Deal
+</UL>
+
+<P><STRONG><a name="[11f]"></a>TxID_Write</STRONG> (Thumb, 694 bytes, Stack size 24 bytes, qc.o(i.TxID_Write))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = TxID_Write &rArr; __ARM_common_switch8
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIM_SetPeriod
+</UL>
+<BR>[Called By]<UL><LI><a href="#[120]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Rom
+<LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Eprom
+</UL>
+
+<P><STRONG><a name="[e5]"></a>TypeC_ClearITFlag</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.TypeC_ClearITFlag))
+<BR><BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[19]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TYPEC_IRQHandler
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Sleep_Deal
+</UL>
+
+<P><STRONG><a name="[dd]"></a>TypeC_Cmd</STRONG> (Thumb, 42 bytes, Stack size 8 bytes, csa36fx30_typec.o(i.TypeC_Cmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = TypeC_Cmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Sleep_Deal
+</UL>
+
+<P><STRONG><a name="[dc]"></a>TypeC_DRPCmd</STRONG> (Thumb, 42 bytes, Stack size 8 bytes, csa36fx30_typec.o(i.TypeC_DRPCmd))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = TypeC_DRPCmd
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Sleep_Deal
+</UL>
+
+<P><STRONG><a name="[e4]"></a>TypeC_GetAutoDetResult</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.TypeC_GetAutoDetResult))
+<BR><BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+</UL>
+
+<P><STRONG><a name="[e3]"></a>TypeC_GetITStatus</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.TypeC_GetITStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[19]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TYPEC_IRQHandler
+</UL>
+
+<P><STRONG><a name="[de]"></a>TypeC_ITConfig</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.TypeC_ITConfig))
+<BR><BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Sleep_Deal
+</UL>
+
+<P><STRONG><a name="[db]"></a>TypeC_Init</STRONG> (Thumb, 178 bytes, Stack size 20 bytes, csa36fx30_typec.o(i.TypeC_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = TypeC_Init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Sleep_Deal
+</UL>
+
+<P><STRONG><a name="[113]"></a>TypeC_Scan</STRONG> (Thumb, 102 bytes, Stack size 16 bytes, input.o(i.TypeC_Scan))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = TypeC_Scan
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+</UL>
+
+<P><STRONG><a name="[da]"></a>TypeC_StructInit</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.TypeC_StructInit))
+<BR><BR>[Called By]<UL><LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+</UL>
+
+<P><STRONG><a name="[cc]"></a>Typec_CCCurrent</STRONG> (Thumb, 44 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.Typec_CCCurrent))
+<BR><BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[e9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Time
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[cd]"></a>Typec_PD51K</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, csa36fx30_typec.o(i.Typec_PD51K))
+<BR><BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[e9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Time
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[ce]"></a>Typec_VconConfig</STRONG> (Thumb, 48 bytes, Stack size 8 bytes, csa36fx30_typec.o(i.Typec_VconConfig))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = Typec_VconConfig
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+
+<P><STRONG><a name="[f]"></a>UART0_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.UART0_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[73]"></a>UART_Cmd</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, csa36fx30_usart.o(i.UART_Cmd))
+<BR><BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Enter_Sleep
+</UL>
+
+<P><STRONG><a name="[12]"></a>UPD0_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.UPD0_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[13]"></a>UPD1_IRQHandler</STRONG> (Thumb, 376 bytes, Stack size 24 bytes, csa36fx30_it.o(i.UPD1_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 232<LI>Call Chain = UPD1_IRQHandler &rArr; F_PD_Receive_Deal &rArr; F_PD_Read &rArr; vendor_define_callback &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[121]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_GetITStatus
+<LI><a href="#[c4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_GetFlagStatus
+<LI><a href="#[122]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ClearFlag
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+<LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Receive_Deal
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[c2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TMOUTIE
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[61]"></a>WDG_ClearWDG</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, csa36fx30_wdg.o(i.WDG_ClearWDG))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = WDG_ClearWDG
+</UL>
+<BR>[Calls]<UL><LI><a href="#[10f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EnRegProt
+<LI><a href="#[10e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DisRegProt
+</UL>
+<BR>[Called By]<UL><LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SwitchTOLDROM
+</UL>
+
+<P><STRONG><a name="[7]"></a>WDT_IRQHandler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, csa36fx30_it.o(i.WDT_IRQHandler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_csa36fx30.o(RESET)
+</UL>
+<P><STRONG><a name="[124]"></a>WWDG_GetCVR</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, csa36fx30_wwdg.o(i.WWDG_GetCVR))
+<BR><BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[ac]"></a>WWDG_Init</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, csa36fx30_wwdg.o(i.WWDG_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+</UL>
+
+<P><STRONG><a name="[125]"></a>WWDG_SetReload</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, csa36fx30_wwdg.o(i.WWDG_SetReload))
+<BR><BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[2e]"></a>__ARM_common_switch8</STRONG> (Thumb, 26 bytes, Stack size 8 bytes, main.o(i.__ARM_common_switch8))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = __ARM_common_switch8
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_PDCur_Deal
+<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DispUpdate
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+<LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_OutVol_Control
+<LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvert
+<LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[115]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch1s
+<LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+<LI><a href="#[e9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Time
+<LI><a href="#[c3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_IT_TXIE
+<LI><a href="#[d1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vendor_define_callback
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_EXITConfig
+<LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_Auto_Retry
+<LI><a href="#[11f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Write
+<LI><a href="#[11d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read_Eprom
+<LI><a href="#[11c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TxID_Read
+<LI><a href="#[108]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_TxScan
+<LI><a href="#[106]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_RxScan
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+</UL>
+
+<P><STRONG><a name="[136]"></a>__scatterload_copy</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_copy), UNUSED)
+
+<P><STRONG><a name="[137]"></a>__scatterload_null</STRONG> (Thumb, 2 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_null), UNUSED)
+
+<P><STRONG><a name="[138]"></a>__scatterload_zeroinit</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_zeroinit), UNUSED)
+
+<P><STRONG><a name="[89]"></a>cal_crc8</STRONG> (Thumb, 30 bytes, Stack size 8 bytes, qc.o(i.cal_crc8))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = cal_crc8
+</UL>
+<BR>[Called By]<UL><LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FCPOutVol_Deal
+</UL>
+
+<P><STRONG><a name="[1b]"></a>main</STRONG> (Thumb, 1124 bytes, Stack size 24 bytes, main.o(i.main))
+<BR><BR>[Stack]<UL><LI>Max Depth = 144<LI>Call Chain = main &rArr; SlotBranch100ms &rArr; SlotBranch1s &rArr; Enter_Sleep &rArr; F_PDInit &rArr; F_Strategy_Reset2
+</UL>
+<BR>[Calls]<UL><LI><a href="#[123]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setQCExParam
+<LI><a href="#[125]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WWDG_SetReload
+<LI><a href="#[124]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WWDG_GetCVR
+<LI><a href="#[110]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;QC1IN_Scan
+<LI><a href="#[126]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Polling_ErrorTime
+<LI><a href="#[10d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MicroB_Scan
+<LI><a href="#[129]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Load2_Scan
+<LI><a href="#[10c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Load1_Scan
+<LI><a href="#[127]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyScan
+<LI><a href="#[10b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;KeyDeal
+<LI><a href="#[107]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Scan
+<LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Init
+<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Detect
+<LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeCInit
+<LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PDInit
+<LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_MCU_Initialization
+<LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DispUpdate
+<LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DispDriver
+<LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusJud
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_End
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SysMode_Control
+<LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_SC8812A_Init
+<LI><a href="#[5a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_VbusCheck
+<LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_OutVol_Control
+<LI><a href="#[4b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_IntCheck
+<LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_I2C_Init
+<LI><a href="#[3f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_DisCharge_Protect_Jud
+<LI><a href="#[3a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_Charge_Pro
+<LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvertInit
+<LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADConvert
+<LI><a href="#[128]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;typec_send_pr_swap
+<LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[112]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SlotBranch100ms
+<LI><a href="#[e8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_PR_Swap_Deal
+<LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_NoDetect_Deal
+<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Hard_Reset_Deal
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SRC_Deal
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+<LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_DealEnd
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BSP_VbusDisc_Deal
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HV_Control
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_WriteBit
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> entry9a.o(.ARM.Collect$$$$0000000B)
+</UL>
+<P><STRONG><a name="[123]"></a>setQCExParam</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, sc8812a_qc.o(i.setQCExParam))
+<BR><BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[128]"></a>typec_send_pr_swap</STRONG> (Thumb, 130 bytes, Stack size 16 bytes, main.o(i.typec_send_pr_swap))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = typec_send_pr_swap &rArr; F_TypeC_Attached_SNK_Deal &rArr; QC1Status_Init &rArr; BSP_I2C_QC1IN_Control &rArr; BSP_I2C_WriteReg &rArr; BSP_I2C_WriteByte
+</UL>
+<BR>[Calls]<UL><LI><a href="#[c7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_dataRoleConfig
+<LI><a href="#[b5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_Init
+<LI><a href="#[df]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_TypeC_Attached_SNK_Deal
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[d6]"></a>vdm_send_polling</STRONG> (Thumb, 102 bytes, Stack size 16 bytes, pd_send.o(i.vdm_send_polling))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = vdm_send_polling &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendDataMsg
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[d5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Send
+</UL>
+
+<P><STRONG><a name="[d1]"></a>vendor_define_callback</STRONG> (Thumb, 438 bytes, Stack size 64 bytes, vendor_define.o(i.vendor_define_callback))
+<BR><BR>[Stack]<UL><LI>Max Depth = 80<LI>Call Chain = vendor_define_callback &rArr; PD_ProtSendDataMsg
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_common_switch8
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_ProtSendDataMsg
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PD_FIFOCtrlInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[c6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;F_PD_Read
+</UL>
+<P>
+<H3>
+Local Symbols
+</H3><P>
+<H3>
+Undefined Global Symbols
+</H3><HR></body></html>

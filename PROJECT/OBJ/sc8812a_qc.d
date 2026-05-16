@@ -1,0 +1,11 @@
+.\obj\sc8812a_qc.o: ..\SOURCE_FILE\sc8812a_qc.c
+.\obj\sc8812a_qc.o: ..\FWLIB\inc\csa36fx30_syscfg.h
+.\obj\sc8812a_qc.o: ..\USER\csa36fx30.h
+.\obj\sc8812a_qc.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\sc8812a_qc.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\sc8812a_qc.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\obj\sc8812a_qc.o: D:\keil\ARM\ARMCC\Bin\..\include\math.h
+.\obj\sc8812a_qc.o: ..\CORE\absacc.h
+.\obj\sc8812a_qc.o: ..\HEAD\sc8812a_qc.h
+.\obj\sc8812a_qc.o: ..\HEAD\i2c.h
+.\obj\sc8812a_qc.o: ..\HEAD\qc.h

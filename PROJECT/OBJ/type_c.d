@@ -1,0 +1,14 @@
+.\obj\type_c.o: ..\SOURCE_FILE\type_c.c
+.\obj\type_c.o: ..\HEAD\type_c.h
+.\obj\type_c.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\type_c.o: ..\FWLIB\inc\csa36fx30_typec.h
+.\obj\type_c.o: ..\USER\csa36fx30.h
+.\obj\type_c.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\type_c.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\obj\type_c.o: D:\keil\ARM\ARMCC\Bin\..\include\math.h
+.\obj\type_c.o: ..\CORE\absacc.h
+.\obj\type_c.o: ..\FWLIB\inc\csa36fx30_upd.h
+.\obj\type_c.o: ..\FWLIB\inc\csa36fx30_pwr.h
+.\obj\type_c.o: ..\FWLIB\inc\csa36fx30_nvic.h
+.\obj\type_c.o: ..\FWLIB\inc\csa36fx30_gpio.h
+.\obj\type_c.o: ..\FWLIB\inc\csa36fx30_rcc.h
